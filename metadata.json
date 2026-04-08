@@ -1,0 +1,5 @@
+{
+  "name": "MED INFO DATA",
+  "description": "A comprehensive medical drug information platform with AI-powered search and visual scanning capabilities.",
+  "requestFramePermissions": ["camera"]
+}
